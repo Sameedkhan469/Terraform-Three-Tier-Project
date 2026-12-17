@@ -31,7 +31,7 @@ resource "aws_db_instance" "mysql" {
 
   db_name  = "threetierdb"
   username = "admin"
-  password = "MySecurePass123!"
+  password = var.db_password
 
   db_subnet_group_name = aws_db_subnet_group.database.name
 
